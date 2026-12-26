@@ -1,0 +1,27 @@
+{
+  "name": "المناسب - محلات المالكي",
+  "short_name": "المناسب",
+  "description": "كتالوج البيع بالجملة بالدرزن — الجوارب والملابس الداخلية والكفوف والشالات • 0774 238 8281",
+  "start_url": "/almonasb/",
+  "scope": "/almonasb/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef4fb",
+  "theme_color": "#13459c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
